@@ -4,4 +4,4 @@
 1Right click your desktop and click "Display settings"
 
 ![dpi2](https://raw.githubusercontent.com/seraphim07/ClayBot/master/Images/dpi2.png)
-2You will see a slider labeled "Change the size of text, apps and other items." Set this to 100%.
+1You will see a slider labeled "Change the size of text, apps and other items." Set this to 100%.
