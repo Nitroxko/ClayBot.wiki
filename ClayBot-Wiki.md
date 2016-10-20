@@ -1,5 +1,7 @@
 # [6.21] "NEW" ClayBot v1.7.1 (Auto Queue for ARAM)
 
+ClayBot automatically queues ARAM for you!
+
 ## Features
 * Auto-queues ARAM for you, infinitely!
 * Global keyboard hook! Press ESC anytime to quit the bot and press F12 to temporarily pause the bot and bring up configuration menu.
